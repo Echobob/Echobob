@@ -1,3 +1,5 @@
+  <p align="center"><img src="assets/alan-wave.gif" width="240" alt="A wooden figure of Alan with a beard and ponytail, waving and holding a lime green wrench" /></p>
+
   <h1 align="center">Hey, I'm Alan 👋</h1>
   <h3 align="center">Cofounder @ <a href="https://practical.works">Practical Works</a> · Fractional CTO · TypeScript, web automation, AI</h3>
 
